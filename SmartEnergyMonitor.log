@@ -1,0 +1,15 @@
+16-06-2026 13:27:27 - ERROR - [main.py:34] - Ng\u01b0\u1eddi d�ng ch\u1ecdn ph�m ch\u1ee9c n\u0103ng kh�ng h\u1ee3p l\u1ec7 tr�n Menu.
+16-06-2026 13:27:38 - DEBUG - [feature_devices.py:9] - Y�u c\u1ea7u hi\u1ec3n th\u1ecb b\u1ea3ng danh s�ch thi\u1ebft b\u1ecb. Quy m� hi\u1ec7n t\u1ea1i: 3
+16-06-2026 13:31:39 - DEBUG - [feature_indices.py:11] - Kh\u1edfi ch\u1ea1y ti\u1ebfn tr�nh c\u1eadp nh\u1eadt s\u1ed1 li\u1ec7u ti�u th\u1ee5.
+16-06-2026 13:33:34 - DEBUG - [feature_indices.py:11] - Khởi chạy tiến trình cập nhật số liệu tiêu thụ.
+16-06-2026 13:35:49 - DEBUG - [feature_indices.py:11] - Khởi chạy tiến trình cập nhật số liệu tiêu thụ.
+16-06-2026 13:37:03 - DEBUG - [feature_indices.py:12] - Khởi chạy tiến trình cập nhật số liệu tiêu thụ.
+16-06-2026 13:37:06 - ERROR - [feature_indices.py:19] - Lỗi: Mã thiết bị không tồn tại!
+16-06-2026 13:37:21 - DEBUG - [feature_indices.py:12] - Khởi chạy tiến trình cập nhật số liệu tiêu thụ.
+16-06-2026 13:38:18 - INFO - [feature_indices.py:34] - [Thành công]: Thiết bị m01 đã check-in số liệu mới.
+16-06-2026 13:38:24 - DEBUG - [feature_devices.py:9] - Yêu cầu hiển thị bảng danh sách thiết bị. Quy mô hiện tại: 3
+16-06-2026 13:40:03 - DEBUG - [feature_alerts.py:10] - Bắt đầu thực thi logic phân tích trạng thái an toàn tải.
+16-06-2026 13:40:19 - DEBUG - [feature_alerts.py:10] - Bắt đầu thực thi logic phân tích trạng thái an toàn tải.
+16-06-2026 13:40:29 - WARNING - [feature_alerts.py:24] - [Cảnh báo]: Thiết bị m02 có lượng tiêu thụ đạt 6500.0 kWh, kích hoạt OVERLOAD!
+16-06-2026 13:41:17 - DEBUG - [feature_devices.py:9] - Yêu cầu hiển thị bảng danh sách thiết bị. Quy mô hiện tại: 3
+16-06-2026 13:51:14 - DEBUG - [feature_reports.py:10] - Khởi chạy luồng tổng hợp chi phí năng lượng.
